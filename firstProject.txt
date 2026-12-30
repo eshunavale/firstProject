@@ -1,2 +1,3 @@
 hi this is my first git project
 and for now am a beginner to this.
+hi today is wednesday
